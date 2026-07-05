@@ -1,0 +1,6 @@
+Java Software Engineer with 6 years experience in enterprise applications and backend systems.
+Skills: Java, Spring Boot, SQL, Kubernetes, Docker, AWS.
+Education: Master's in Software Engineering.
+Projects:
+- Implemented microservices architecture for fintech platform.
+- Developed Java-based analytics services for real-time reporting.

@@ -1,0 +1,6 @@
+Data Scientist experienced in predictive modeling, statistical analysis, and NLP.
+Skills: Python, ML, AWS, SQL, pandas, scikit-learn, TensorFlow.
+Education: Master's in Data Science.
+Projects:
+- Built churn prediction model for retail.
+- Deployed AI pipeline using Docker and AWS.

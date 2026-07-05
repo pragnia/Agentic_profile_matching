@@ -1,0 +1,6 @@
+Senior Python Developer with 7 years experience building data pipelines, machine learning models, and API services.
+Skills: Python, AWS, Docker, SQL, PyTorch, pandas, FastAPI.
+Education: Bachelor's in Computer Science.
+Projects:
+- Built a recommendation engine for e-commerce.
+- Led migration from monolith to microservices.
